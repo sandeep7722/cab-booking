@@ -1,0 +1,8 @@
+{
+  "pickup": "delhi",
+  "dropoff": "noida",
+  "date": "2026-06-01",
+  "time": "10:30",
+  "tripType": "one-way",
+  "carId": "hatchback"
+}

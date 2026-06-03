@@ -1,0 +1,13 @@
+[2m12:39:20 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: D:/development-sandeep/car-booking/client/src/styles.css:873:1: Unclosed block[39m
+  Plugin: [35mvite:css[39m
+  File: [36mD:/development-sandeep/car-booking/client/src/styles.css[39m
+      at Input.error (D:\development-sandeep\car-booking\node_modules\postcss\lib\input.js:135:16)
+      at Parser.unclosedBlock (D:\development-sandeep\car-booking\node_modules\postcss\lib\parser.js:582:22)
+      at Parser.endFile (D:\development-sandeep\car-booking\node_modules\postcss\lib\parser.js:342:35)
+      at Parser.parse (D:\development-sandeep\car-booking\node_modules\postcss\lib\parser.js:483:10)
+      at parse (D:\development-sandeep\car-booking\node_modules\postcss\lib\parse.js:11:12)
+      at new LazyResult (D:\development-sandeep\car-booking\node_modules\postcss\lib\lazy-result.js:165:16)
+      at Processor.process (D:\development-sandeep\car-booking\node_modules\postcss\lib\processor.js:53:14)
+      at compileCSS (D:\development-sandeep\car-booking\node_modules\vite\dist\node\chunks\dep-0a035c79.js:37465:10)
+      at async TransformContext.transform (D:\development-sandeep\car-booking\node_modules\vite\dist\node\chunks\dep-0a035c79.js:37010:55)
+      at async Object.transform (D:\development-sandeep\car-booking\node_modules\vite\dist\node\chunks\dep-0a035c79.js:39317:30)
