@@ -18,15 +18,93 @@ Port 3004 is in use, trying another one...
 [2m12:30:05 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
 [2m12:30:06 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
 [2m12:31:07 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
-[39m [32mpage reload [39m[2mindex.html[22m
-[2m12:30:06 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
-[2m12:31:07 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
-[2m12:31:17 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
-[2m12:32:03 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
-[2m12:32:18 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
-[2m12:32:25 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
-[2m12:32:55 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
-[2m12:38:37 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
-[2m12:39:20 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:00:19 PM[22m [36m[1m[vite][22m[39m [32m.env.example changed, restarting server...[39m
+Port 3000 is in use, trying another one...
+Port 3001 is in use, trying another one...
+[2m2:00:20 PM[22m [36m[1m[vite][22m[39m server restarted.
+
+  > Network:  [36mhttp://100.112.208.16:[1m3002[22m/[39m
+  > Network:  [36mhttp://192.168.1.10:[1m3002[22m/[39m
+  > Local:    [36mhttp://localhost:[1m3002[22m/[39m
+[2m2:00:38 PM[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+Port 3000 is in use, trying another one...
+[2m2:00:38 PM[22m [36m[1m[vite][22m[39m server restarted.
+
+  > Network:  [36mhttp://100.112.208.16:[1m3001[22m/[39m
+  > Network:  [36mhttp://192.168.1.10:[1m3001[22m/[39m
+  > Local:    [36mhttp://localhost:[1m3001[22m/[39m
+][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
 [2m12:39:22 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
 [2m12:43:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:43:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:43:51 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m9:31:14 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:31:50 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:31:51 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:31:54 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:31:56 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:31:57 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:32:37 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:32:38 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:32:40 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:32:42 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:33:02 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:35:22 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m10:25:52 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:36:35 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:40:38 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:42:42 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:42:43 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:47:00 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m11:08:02 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/api.js[22m
+[2m11:16:43 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m11:19:50 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m11:21:00 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:10:12 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:10:14 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:10:16 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:10:18 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:10:25 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:10:29 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:10:33 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:10:39 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:27:41 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:27:42 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:27:44 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:27:45 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:27:50 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:27:58 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:27:59 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:28:01 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:28:03 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:28:09 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m1:30:18 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m1:30:21 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m1:30:26 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:00:19 PM[22m [36m[1m[vite][22m[39m [32m.env.example changed, restarting server...[39m
+Port 3000 is in use, trying another one...
+Port 3001 is in use, trying another one...
+Port 3002 is in use, trying another one...
+Port 3003 is in use, trying another one...
+Port 3004 is in use, trying another one...
+Port 3005 is in use, trying another one...
+Port 3006 is in use, trying another one...
+[2m2:00:20 PM[22m [36m[1m[vite][22m[39m server restarted.
+
+  > Network:  [36mhttp://100.112.208.16:[1m3007[22m/[39m
+  > Network:  [36mhttp://192.168.1.10:[1m3007[22m/[39m
+  > Local:    [36mhttp://localhost:[1m3007[22m/[39m
+[2m2:00:38 PM[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+Port 3000 is in use, trying another one...
+Port 3001 is in use, trying another one...
+Port 3002 is in use, trying another one...
+Port 3003 is in use, trying another one...
+Port 3004 is in use, trying another one...
+Port 3005 is in use, trying another one...
+Port 3006 is in use, trying another one...
+Port 3007 is in use, trying another one...
+[2m2:00:38 PM[22m [36m[1m[vite][22m[39m server restarted.
+
+  > Network:  [36mhttp://100.112.208.16:[1m3008[22m/[39m
+  > Network:  [36mhttp://192.168.1.10:[1m3008[22m/[39m
+  > Local:    [36mhttp://localhost:[1m3008[22m/[39m

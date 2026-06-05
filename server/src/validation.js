@@ -9,7 +9,8 @@ export const quoteSchema = z.object({
   date: z.string().regex(datePattern),
   time: z.string().regex(timePattern),
   tripType: z.enum(['one-way', 'round-trip']).default('one-way'),
-  carId: z.string().trim().min(2)
+  carId: z.string().trim().min(2),
+  distanceKm: z.number().positive().optional()
 });
 
 export const bookingSchema = z.object({

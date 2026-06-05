@@ -15,20 +15,21 @@ const clientDist = path.resolve(__dirname, '../../client/dist');
 app.use(helmet());
 app.use(
   cors({
-    origin: config.nodeEnv === 'production' ? false : config.clientOrigin
+    origin: config.nodeEnv === 'production' ? false : true
   })
 );
 app.use(express.json({ limit: '100kb' }));
 app.use(morgan(config.nodeEnv === 'production' ? 'combined' : 'dev'));
-app.use(
-  '/api',
-  rateLimit({
-    windowMs: 15 * 60 * 1000,
-    limit: 120,
-    standardHeaders: 'draft-7',
-    legacyHeaders: false
-  })
-);
+  app.use(
+    '/api',
+    rateLimit({
+      windowMs: 15 * 60 * 1000,
+      // Increased to prevent UI failures during repeated testing / refreshes
+      max: 1000,
+      standardHeaders: 'draft-7',
+      legacyHeaders: false
+    })
+  );
 
 app.use('/api', router);
 
