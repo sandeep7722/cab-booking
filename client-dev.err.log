@@ -11,3 +11,177 @@
       at compileCSS (D:\development-sandeep\car-booking\node_modules\vite\dist\node\chunks\dep-0a035c79.js:37465:10)
       at async TransformContext.transform (D:\development-sandeep\car-booking\node_modules\vite\dist\node\chunks\dep-0a035c79.js:37010:55)
       at async Object.transform (D:\development-sandeep\car-booking\node_modules\vite\dist\node\chunks\dep-0a035c79.js:39317:30)
+[2m9:31:50 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:186:21: ERROR: Expected ")" but found "}"[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/development-sandeep/car-booking/client/src/App.jsx[39m
+[33m  
+  [33mExpected ")" but found "}"[33m
+  184|          const lon = pos.coords.longitude;
+  185|  
+  186|                      }}
+     |                       ^
+  187|                    >
+  188|                      OK
+  [39m
+      at failureErrorWithLog (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1624:15)
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1413:29
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:678:9
+      at handleIncomingPacket (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:775:9)
+      at Socket.readFromStdout (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:644:7)
+      at Socket.emit (node:events:376:20)
+      at addChunk (node:internal/streams/readable:311:12)
+      at readableAddChunk (node:internal/streams/readable:286:9)
+      at Socket.Readable.push (node:internal/streams/readable:225:10)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:192:23)
+Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:186:21: ERROR: Expected ")" but found "}"
+Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:203:21: ERROR: Expected ";" but found "size"
+[2m9:31:51 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:203:21: ERROR: Expected ";" but found "size"[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/development-sandeep/car-booking/client/src/App.jsx[39m
+[33m  
+  [33mExpected ";" but found "size"[33m
+  201|              <div>
+  202|                <span>24/7</span>
+  203|                <Clock size={18} />
+     |                       ^
+  204|                <p>call support</p>
+  205|              </div>
+  [39m
+      at failureErrorWithLog (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1624:15)
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1413:29
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:678:9
+      at handleIncomingPacket (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:775:9)
+      at Socket.readFromStdout (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:644:7)
+      at Socket.emit (node:events:376:20)
+      at addChunk (node:internal/streams/readable:311:12)
+      at readableAddChunk (node:internal/streams/readable:286:9)
+      at Socket.Readable.push (node:internal/streams/readable:225:10)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:192:23)
+Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:2:9: ERROR: Expected identifier but found "/"
+[2m9:31:54 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:2:9: ERROR: Expected identifier but found "/"[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/development-sandeep/car-booking/client/src/App.jsx[39m
+[33m  
+  [33mExpected identifier but found "/"[33m
+  1  |  
+  2  |          </div>
+     |           ^
+  3  |        </section>
+  4  |  
+  [39m
+      at failureErrorWithLog (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1624:15)
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1413:29
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:678:9
+      at handleIncomingPacket (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:775:9)
+      at Socket.readFromStdout (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:644:7)
+      at Socket.emit (node:events:376:20)
+      at addChunk (node:internal/streams/readable:311:12)
+      at readableAddChunk (node:internal/streams/readable:286:9)
+      at Socket.Readable.push (node:internal/streams/readable:225:10)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:192:23)
+Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:245:14: ERROR: Expected ">" but found "<"
+[2m9:31:56 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:245:14: ERROR: Expected ">" but found "<"[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/development-sandeep/car-booking/client/src/App.jsx[39m
+[33m  
+  [33mExpected ">" but found "<"[33m
+  243|                    <input
+  244|                      value={trip.pickup}
+  245|                </summary>
+     |                ^
+  246|                <div className="faq-body">
+  247|                  <p>
+  [39m
+      at failureErrorWithLog (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1624:15)
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1413:29
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:678:9
+      at handleIncomingPacket (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:775:9)
+      at Socket.readFromStdout (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:644:7)
+      at Socket.emit (node:events:376:20)
+      at addChunk (node:internal/streams/readable:311:12)
+      at readableAddChunk (node:internal/streams/readable:286:9)
+      at Socket.Readable.push (node:internal/streams/readable:225:10)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:192:23)
+Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:165:89: ERROR: Expected "]" but found ";"
+[2m9:32:37 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:165:89: ERROR: Expected "]" but found ";"[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/development-sandeep/car-booking/client/src/App.jsx[39m
+[33m  
+  [33mExpected "]" but found ";"[33m
+  163|      return [
+  164|        'Allow location permission for this site.',
+  165|                      setCallNotice(`Call direction: Please call ${phoneNumber} manually.`);
+     |                                                                                           ^
+  166|                    } else {
+  167|                      setCallNotice('');
+  [39m
+      at failureErrorWithLog (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1624:15)
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1413:29
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:678:9
+      at handleIncomingPacket (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:775:9)
+      at Socket.readFromStdout (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:644:7)
+      at Socket.emit (node:events:376:20)
+      at addChunk (node:internal/streams/readable:311:12)
+      at readableAddChunk (node:internal/streams/readable:286:9)
+      at Socket.Readable.push (node:internal/streams/readable:225:10)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:192:23)
+Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:180:23: ERROR: Expected ";" but found "className"
+[2m9:32:39 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:180:23: ERROR: Expected ";" but found "className"[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/development-sandeep/car-booking/client/src/App.jsx[39m
+[33m  
+  [33mExpected ";" but found "className"[33m
+  178|  
+  179|                    <div className="alert-title">Phone dialing not supported</div>
+  180|                    <div className="alert-message">{callNotice}</div>
+     |                         ^
+  181|                    <button
+  182|                      type="button"
+  [39m
+      at failureErrorWithLog (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1624:15)
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1413:29
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:678:9
+      at handleIncomingPacket (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:775:9)
+      at Socket.readFromStdout (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:644:7)
+      at Socket.emit (node:events:376:20)
+      at addChunk (node:internal/streams/readable:311:12)
+      at readableAddChunk (node:internal/streams/readable:286:9)
+      at Socket.Readable.push (node:internal/streams/readable:225:10)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:192:23)
+Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:197:30: ERROR: Unterminated regular expression
+[2m9:32:40 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+D:/development-sandeep/car-booking/client/src/App.jsx:197:30: ERROR: Unterminated regular expression[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/development-sandeep/car-booking/client/src/App.jsx[39m
+[33m  
+  [33mUnterminated regular expression[33m
+  195|          const permissionDenied = err && (err.code === 1 || err.code === 2);
+  196|          const prefix = permissionDenied
+  197|                <span>4.9</span>
+     |                                ^
+  198|                <Star size={18} fill="currentColor" />
+  199|                <p>customer rating</p>
+  [39m
+      at failureErrorWithLog (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1624:15)
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:1413:29
+      at D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:678:9
+      at handleIncomingPacket (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:775:9)
+      at Socket.readFromStdout (D:\development-sandeep\car-booking\node_modules\esbuild\lib\main.js:644:7)
+      at Socket.emit (node:events:376:20)
+      at addChunk (node:internal/streams/readable:311:12)
+      at readableAddChunk (node:internal/streams/readable:286:9)
+      at Socket.Readable.push (node:internal/streams/readable:225:10)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:192:23)
