@@ -1,7 +1,7 @@
 import React from 'react';
 
 const faqs = [
-  ['How do I book?', 'Call us or use our online search. Enter your pickup and drop-off locations, select your car, and confirm the price. Booking takes minutes.'],
+  ['How do I book?', 'Call us. Tell us your pickup and drop-off locations, select your cab, and confirm the price. Booking takes minutes.'],
   ['What payment methods do you accept?', 'We accept all major credit cards, debit cards, and digital wallets. Payment is processed securely when you complete your booking.'],
   ['Can I cancel my booking?', 'Yes. Cancellations made before your pickup time are fully refundable. Check your booking details for the exact cancellation window.'],
   ['What if I need to change my ride?', 'Contact us before your scheduled pickup. We\'ll help you modify your destination, time, or car selection if available.'],

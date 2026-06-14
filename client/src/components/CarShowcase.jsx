@@ -3,6 +3,34 @@ import { Users, ChevronLeft, ChevronRight } from 'lucide-react';
 
 const cars = [
   {
+    id: 'toto-riksha',
+    name: 'Toto / E-Riksha',
+    seats: 3,
+    image: 'https://images.unsplash.com/photo-1628624770721-5d2c063a64af?auto=format&fit=crop&w=600&q=80',
+    bgPos: 'center 50%'
+  },
+  {
+    id: 'e-riksha',
+    name: 'E-Riksha',
+    seats: 4,
+    image: 'https://images.unsplash.com/photo-1628624770721-5d2c063a64af?auto=format&fit=crop&w=600&q=80',
+    bgPos: 'center 50%'
+  },
+  {
+    id: 'bike',
+    name: 'Bike',
+    seats: 2,
+    image: 'https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=600&q=80',
+    bgPos: 'center 55%'
+  },
+  {
+    id: 'thar',
+    name: 'Thar',
+    seats: 4,
+    image: 'https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?auto=format&fit=crop&w=600&q=80',
+    bgPos: 'center 50%'
+  },
+  {
     id: 'hatchback',
     name: 'Hatchback',
     seats: 4,
@@ -76,7 +104,7 @@ export default function CarShowcase() {
     <section className="showcase-section" id="cars">
       <div className="showcase-header">
         <p className="eyebrow">Our fleet</p>
-        <h2>Choose the perfect car for your trip</h2>
+        <h2>Choose the perfect cab for your trip</h2>
         <p className="showcase-subtitle">
           From compact hatchbacks to luxury sedans — browse our full range.
         </p>

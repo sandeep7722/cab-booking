@@ -36,7 +36,7 @@ export default function HeroSection({ onCallNotice }) {
           </p>
           <h2>Book your ride in minutes, not hours</h2>
           <p>
-            Browse our fleet, pick your car, and call us to book. Simple as that.
+            Call us to book. Simple as that.
           </p>
           <div className="hero-actions">
             <a className="primary-button" href={`tel:${phoneNumber}`} onClick={handleCall}>
