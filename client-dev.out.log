@@ -33,11 +33,15 @@ Port 3000 is in use, trying another one...
   > Network:  [36mhttp://100.112.208.16:[1m3001[22m/[39m
   > Network:  [36mhttp://192.168.1.10:[1m3001[22m/[39m
   > Local:    [36mhttp://localhost:[1m3001[22m/[39m
-][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
-[2m12:39:22 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
-[2m12:43:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
-[2m12:43:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
-[2m12:43:51 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:12:44 PM[22m [36m[1m[vite][22m[39m [32m.env.example changed, restarting server...[39m
+Port 3000 is in use, trying another one...
+Port 3001 is in use, trying another one...
+[2m2:12:44 PM[22m [36m[1m[vite][22m[39m server restarted.
+
+  > Network:  [36mhttp://100.112.208.16:[1m3002[22m/[39m
+  > Network:  [36mhttp://192.168.1.10:[1m3002[22m/[39m
+  > Local:    [36mhttp://localhost:[1m3002[22m/[39m
+22m
 [2m9:31:14 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
 [2m9:31:50 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
 [2m9:31:51 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
@@ -108,3 +112,15 @@ Port 3007 is in use, trying another one...
   > Network:  [36mhttp://100.112.208.16:[1m3008[22m/[39m
   > Network:  [36mhttp://192.168.1.10:[1m3008[22m/[39m
   > Local:    [36mhttp://localhost:[1m3008[22m/[39m
+[2m2:12:44 PM[22m [36m[1m[vite][22m[39m [32m.env.example changed, restarting server...[39m
+Port 3000 is in use, trying another one...
+Port 3001 is in use, trying another one...
+Port 3002 is in use, trying another one...
+Port 3003 is in use, trying another one...
+Port 3004 is in use, trying another one...
+Port 3005 is in use, trying another one...
+[2m2:12:44 PM[22m [36m[1m[vite][22m[39m server restarted.
+
+  > Network:  [36mhttp://100.112.208.16:[1m3006[22m/[39m
+  > Network:  [36mhttp://192.168.1.10:[1m3006[22m/[39m
+  > Local:    [36mhttp://localhost:[1m3006[22m/[39m

@@ -1,7 +1,18 @@
 import React from 'react';
-import { ArrowRight, BadgeCheck, Car, Clock, Phone, Sparkles, Star } from 'lucide-react';
+import { BadgeCheck, Car, Clock, Phone, Sparkles, Star } from 'lucide-react';
 
-export default function HeroSection({ onCallNotice, phoneNumber }) {
+const phoneNumber = import.meta.env.VITE_COMPANY_PHONE || '7458836059';
+
+export default function HeroSection({ onCallNotice }) {
+  function handleCall(e) {
+    const isMobile = typeof navigator !== 'undefined' &&
+      /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
+    if (!isMobile) {
+      e.preventDefault();
+      onCallNotice(`Please call ${phoneNumber} manually.`);
+    }
+  }
+
   return (
     <section className="hero">
       <nav className="topbar" aria-label="Primary navigation">
@@ -10,21 +21,9 @@ export default function HeroSection({ onCallNotice, phoneNumber }) {
           <span>SwiftRide</span>
         </a>
         <div className="nav-actions">
-          <a href="#booking">Self Booking</a>
-          <a
-            className="call-link"
-            href={`tel:${phoneNumber}`}
-            onClick={(e) => {
-              const isMobile = typeof navigator !== 'undefined' &&
-                /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
-              if (!isMobile) {
-                e.preventDefault();
-                onCallNotice(`Please call ${phoneNumber} manually (dial pad may not open on this device).`);
-              }
-            }}
-          >
+          <a className="call-link" href={`tel:${phoneNumber}`} onClick={handleCall}>
             <Phone size={18} />
-            Book by Call
+            Book by Call — {phoneNumber}
           </a>
         </div>
       </nav>
@@ -37,14 +36,10 @@ export default function HeroSection({ onCallNotice, phoneNumber }) {
           </p>
           <h2>Book your ride in minutes, not hours</h2>
           <p>
-            Call us or search online. Pick your car, see the price, and book instantly. Simple as that.
+            Browse our fleet, pick your car, and call us to book. Simple as that.
           </p>
           <div className="hero-actions">
-            <a className="primary-button" href="#booking">
-              Search Ride
-              <ArrowRight size={18} />
-            </a>
-            <a className="secondary-button" href={`tel:${phoneNumber}`}>
+            <a className="primary-button" href={`tel:${phoneNumber}`} onClick={handleCall}>
               <Phone size={18} />
               {phoneNumber}
             </a>

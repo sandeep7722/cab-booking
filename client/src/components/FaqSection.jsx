@@ -8,16 +8,7 @@ const faqs = [
   ['Is my personal information safe?', 'We use industry-standard encryption to protect your data. Your privacy is important to us and we never share your information.']
 ];
 
-export default function FaqSection({ onCallNotice, phoneNumber }) {
-  function handleContactClick(e) {
-    const isMobile = typeof navigator !== 'undefined' &&
-      /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
-    if (!isMobile) {
-      e.preventDefault();
-      onCallNotice(`Please call ${phoneNumber} manually.`);
-    }
-  }
-
+export default function FaqSection() {
   return (
     <section className="faq-section" id="faq" aria-label="FAQs">
       <div className="faq-wrap">
@@ -38,16 +29,6 @@ export default function FaqSection({ onCallNotice, phoneNumber }) {
               </div>
             </details>
           ))}
-        </div>
-
-        <div className="faq-footer">
-          <div className="faq-footer-copy">
-            <h3 className="faq-footer-title">Still have questions?</h3>
-            <p className="faq-footer-text">Reach out to our support team anytime.</p>
-          </div>
-          <a className="faq-contact-btn primary-button" href={`tel:${phoneNumber}`} onClick={handleContactClick}>
-            Contact us
-          </a>
         </div>
       </div>
     </section>
